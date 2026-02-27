@@ -1,0 +1,3 @@
+TypeError: Cannot read properties of undefined (reading 'address')
+    at main (C:\Users\guruy\Documents\ZEROPOINT (2)\ZEROPOINT\scripts\deploy.js:9:67)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
